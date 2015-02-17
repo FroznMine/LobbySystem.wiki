@@ -1,2 +1,2 @@
-* Features
-* Setup
+* [[Features|features]]
+* [[Setup|setup]]
